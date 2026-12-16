@@ -1,0 +1,32 @@
+# Local data and derived outputs — never commit real bank statements
+*.duckdb
+*.duckdb.wal
+*.duckdb-journal
+exports/
+transactions-bsa/
+metrics_*.json
+
+# Local Python/runtime dependencies
+deps/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node leftovers from the original DuckDB probe
+node_modules/
+.pnpm-store/
+package.json
+pnpm-lock.yaml
+temp_list_tables.js
+
+# Scratch directories and local task notes
+.tmp/
+temp/
+newdir/
+sql/
+bank-statement-agent-prompt.md
+
+# OS
+.DS_Store
+Thumbs.db
